@@ -20,5 +20,5 @@ The best practises in Java provides an introduction to the following subjects:
 
 # Experts:
 The following PhD's & PostDocs are experienced with Java and can be asked to help with generic programming questions:
-- Florian van Daalen
+* Florian
 
