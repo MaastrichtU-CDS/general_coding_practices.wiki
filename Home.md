@@ -6,29 +6,29 @@ Each subject has some designated experts with experience who can help with gener
 The following subjects are covered:
 
 ## Languages:
-- Java
--- Experts:
---- Florian
-- Python:
--- Experts:
---- Aiara
-- R:
--- Experts:
---- Petros
+* Java
+  * Experts:
+    * Florian
+* Python:
+  * Experts:
+    * Aiara
+* R:
+  * Experts:
+    * Petros
 
 ## Version Management:
-- Git
--- Experts:
---- Florian
+* Git
+  * Experts:
+    * Florian
 
 ## Object Oriented Programming:
 Experts:
-- Florian
+* Florian
 
 ## Functional Programming:
 Experts:
--
+*
 
 ## Docker:
 Experts:
-- Pedro
+* Pedro
