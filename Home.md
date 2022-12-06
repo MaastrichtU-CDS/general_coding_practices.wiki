@@ -5,7 +5,7 @@ Each subject has some designated experts with experience who can help with gener
 
 The following subjects are covered:
 
-## Languages:
+## Languages
 * Java
   * Experts:
     * Florian
@@ -16,19 +16,19 @@ The following subjects are covered:
   * Experts:
     * Petros
 
-## Version Management:
+## Version Management
 * Git
   * Experts:
     * Florian
 
-## Object Oriented Programming:
+## Object Oriented Programming
 Experts:
 * Florian
 
-## Functional Programming:
+## Functional Programming
 Experts:
 *
 
-## Docker:
+## Docker
 Experts:
 * Pedro
