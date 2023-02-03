@@ -8,10 +8,10 @@ The following subjects are covered:
 ## Languages
 * Java
   * Experts:
-    * Florian
+    * Florian, Sander & Johan
 * Python:
   * Experts:
-    * Aiara
+    * Ananya, Pedro & Aiara
 * R:
   * Experts:
     * Petros
@@ -19,7 +19,7 @@ The following subjects are covered:
 ## Version Management
 * Git
   * Experts:
-    * Florian
+    * Florian & Aiara
 
 ## Object Oriented Programming
 Experts:
@@ -27,8 +27,8 @@ Experts:
 
 ## Functional Programming
 Experts:
-*
+* Aiara
 
 ## Docker
 Experts:
-* Pedro
+* Pedro, Ananya & Johan
