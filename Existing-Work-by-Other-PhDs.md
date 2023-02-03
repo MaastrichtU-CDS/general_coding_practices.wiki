@@ -12,7 +12,7 @@ The following algorithms & tools have already been implemented by other PhDs. Pl
 An algorithm to calculate the scalar product for n-parties.
 
 ### VertiBayes
-* Language: java
+* Language: java, python (vantage6 integration)
 * Use-case: independently or within vantage6
 * Developer: Florian
 * Repo: https://github.com/MaastrichtU-CDS/vertibayes
@@ -26,7 +26,7 @@ An algorithm for training bayesian networks in a federated setting. Can handle v
 ### ARGOS infra
 * Language: shell
 * Use-case: federated deep learning
-* Developer: Ananya
+* Developer: Ananya et al.
 * Repo: https://github.com/MaastrichtU-CDS/argos-infrastructure
 
 Adaptation of the vantage6 federated learning infrastructure with an added computing node.
@@ -37,7 +37,7 @@ Adaptation of the vantage6 federated learning infrastructure with an added compu
 ### FAIRnotator
 * Language: mostly python
 * Use-case: triplifier method
-* Developers: Johan, Shashank et al.
+* Developer: Johan, Shashank et al.
 * Repo: https://github.com/MaastrichtU-CDS/EPND-FAIRification
 
 Semi-automatic tool for data harmonisation and metadata creation.
@@ -45,9 +45,7 @@ Semi-automatic tool for data harmonisation and metadata creation.
 ### FAIRifier
 * Language: python
 * Use-case: R2RML method
-* Developers: Jasper, Aiara et al.
-* Repos: 
-    - https://github.com/MaastrichtU-CDS/fairifier2
-    - https://github.com/MaastrichtU-CDS/fairifier2-app
+* Developer: Jasper, Aiara et al.
+* Repo: https://github.com/MaastrichtU-CDS/fairifier2
 
 Semi-automatic tool for data harmonisation.
