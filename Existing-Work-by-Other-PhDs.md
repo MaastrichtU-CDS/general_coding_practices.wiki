@@ -1,7 +1,8 @@
 The following algorithms & tools have already been implemented by other PhDs. Please make use of these.
 
-### Federated Learning algorithms
-## privacy preserving n-party Scalar product protocol
+## Federated Learning algorithms
+
+### Privacy preserving n-party Scalar product protocol
 * Language: java
 * Use-case: independently or within vantage6
 * Developer: Florian
@@ -10,7 +11,7 @@ The following algorithms & tools have already been implemented by other PhDs. Pl
 
 An algorithm to calculate the scalar product for n-parties.
 
-## VertiBayes
+### VertiBayes
 * Language: java
 * Use-case: independently or within vantage6
 * Developer: Florian
@@ -19,4 +20,32 @@ An algorithm to calculate the scalar product for n-parties.
 
 An algorithm for training bayesian networks in a federated setting. Can handle vertical, horizontal and hybrid splits of the data. Can handle an arbitrary amount of parties. Can handle missing data.
 
-# FAIR-ification tools:
+
+## Federated Learning infrastructure
+
+### ARGOS infra
+* Language: shell
+* Use-case: federated deep learning
+* Developer: Ananya et al.
+* Repo: https://github.com/MaastrichtU-CDS/argos-infrastructure
+
+Adaptation of the vantage6 federated learning infrastructure with an added computing node.
+
+
+## FAIRification tools
+
+### FAIRnotator
+* Language: mostly python
+* Use-case: triplifier method
+* Developer: Johan, Shashank et al.
+* Repo: https://github.com/MaastrichtU-CDS/EPND-FAIRification
+
+Semi-automatic tool for data harmonisation and metadata creation.
+
+### FAIRifier
+* Language: python
+* Use-case: R2RML method
+* Developer: Jasper, Aiara et al.
+* Repo: https://github.com/MaastrichtU-CDS/fairifier2
+
+Semi-automatic tool for data harmonisation.
