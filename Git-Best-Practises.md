@@ -12,4 +12,4 @@ They contain a short introduction for the following subjects:
 ## Experts
 The following PhD's & PostDocs are experienced with Git and can be asked to help with generic programming questions:
 
-* Florian
+* Florian & Aiara
