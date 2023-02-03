@@ -9,7 +9,7 @@ They contain a short introduction for the following subjects:
 - Introduction to the two basic version management strategies
 - General version management advice.
 
-# Experts:
+## Experts
 The following PhD's & PostDocs are experienced with Git and can be asked to help with generic programming questions:
 
 * Florian
