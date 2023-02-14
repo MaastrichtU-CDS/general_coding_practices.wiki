@@ -39,7 +39,7 @@ As this project level concerns only toy projects only the most basic of requirem
 ## Level 2: Short scripts
 ### Description:
 A reusable script for a specific function. This script is mature enough to reuse.
-Examples of this include excercises that can be re-used by different teachers, scripts for automaticly transforming files into a different format,  deployment scripts, scripts to apply a mask to data, scripts for training a model using a specific library, etc.
+Examples of this include excercises that can be re-used by different teachers during practicals, scripts for automaticly transforming files into a different format,  deployment scripts, scripts to apply a mask to data, scripts for training a model using a specific library, etc.
 
 This is the first level of project where it is expected to put some extra effort into the maintenance of your code. However, as these projects are still extremly small most of the code should still be self-documenting and the effort should still be limited.
 
