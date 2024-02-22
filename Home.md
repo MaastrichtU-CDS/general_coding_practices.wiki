@@ -15,6 +15,8 @@ The following subjects are covered:
 * R:
   * Experts:
     * Petros
+    * Johan
+    * Rianne
 
 ## Version Management
 * Git
