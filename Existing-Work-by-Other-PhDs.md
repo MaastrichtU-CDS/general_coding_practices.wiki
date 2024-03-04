@@ -20,6 +20,14 @@ An algorithm to calculate the scalar product for n-parties.
 
 An algorithm for training bayesian networks in a federated setting. Can handle vertical, horizontal and hybrid splits of the data. Can handle an arbitrary amount of parties. Can handle missing data.
 
+### FBNE
+* Language: java, python (vantage6 integration)
+* Use-case: independently or within vantage6
+* Developer: Florian
+* Repo: https://github.com/MaastrichtU-CDS/bayesianEnsemble
+* Article: https://ieeexplore.ieee.org/document/10306230
+* Free version: https://arxiv.org/abs/2402.12142
+
 
 ## Federated Learning infrastructure
 
